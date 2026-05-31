@@ -1,0 +1,39 @@
+# ═══════════════════════════════════════════════════════════════
+# Smart Resume AI v3 — Python Dependencies
+# ML-powered, dataset-driven ATS analysis
+# ═══════════════════════════════════════════════════════════════
+
+# ── Core Framework ────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── NLP & Text Processing ─────────────────────────────────────
+spacy>=3.7.0
+nltk>=3.8.1
+python-docx>=1.1.0
+PyPDF2>=3.0.1
+
+# ── Machine Learning (semantic matching) ──────────────────────
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# ── Data & Visualization ──────────────────────────────────────
+pandas>=2.2.0
+plotly>=5.19.0
+openpyxl>=3.1.2
+
+# ── PDF Generation ────────────────────────────────────────────
+reportlab>=4.1.0
+
+# ── HTML → PDF (optional, for Resume Builder) ─────────────────
+# weasyprint>=60.0    # Uncomment for best HTML→PDF conversion
+# pdfkit>=1.0.0      # Alternative: requires wkhtmltopdf installed
+
+# ── Database ──────────────────────────────────────────────────
+pymongo>=4.6.0          # Optional: MongoDB support (falls back to SQLite)
+
+# ── Utilities ─────────────────────────────────────────────────
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# ── Google Gemini AI (latest SDK) ────────────────────────────────────────
+google-genai>=2.0.0
